@@ -14,6 +14,6 @@ Codename:	xenial
 
 version - 16
 
-wget http://public-repo-1.hortonworks.com/HDP/ubuntu16/2.x/updates/2.6.1.0/hdp.list -O /etc/apt/sources.list.d/hdp.list
+sudo wget http://public-repo-1.hortonworks.com/HDP/ubuntu16/2.x/updates/2.6.1.0/hdp.list -O /etc/apt/sources.list.d/hdp.list
 
 
