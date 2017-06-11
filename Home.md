@@ -2,20 +2,20 @@ Welcome to the HDP-MANUAL-SETUP wiki!
 
  Format and Start HDFS
 
-    Modify the JAVA_HOME value in the hadoop-env.sh file:
+ Modify the JAVA_HOME value in the hadoop-env.sh file:
 
-    export JAVA_HOME=/usr/java/default
+ export JAVA_HOME=/usr/java/default
 
-    Execute the following commands on the NameNode host machine:
+ Execute the following commands on the NameNode host machine:
 
-    su - $HDFS_USER
-    /usr/hdp/current/hadoop-hdfs-namenode/../hadoop/bin/hdfs namenode -format
-    /usr/hdp/current/hadoop-hdfs-namenode/../hadoop/sbin/hadoop-daemon.sh --config $HADOOP_CONF_DIR start namenode
+ su - $HDFS_USER
+ /usr/hdp/current/hadoop-hdfs-namenode/../hadoop/bin/hdfs namenode -format
+ /usr/hdp/current/hadoop-hdfs-namenode/../hadoop/sbin/hadoop-daemon.sh --config $HADOOP_CONF_DIR start namenode
 
-    Execute the following commands on the SecondaryNameNode:
+ Execute the following commands on the SecondaryNameNode:
 
-    su - $HDFS_USER
-    /usr/hdp/current/hadoop-hdfs-secondarynamenode/../hadoop/sbin/hadoop-daemon.sh --config $HADOOP_CONF_DIR start secondarynamenode
+ su - $HDFS_USER
+ /usr/hdp/current/hadoop-hdfs-secondarynamenode/../hadoop/sbin/hadoop-daemon.sh --config $HADOOP_CONF_DIR start secondarynamenode
 
     Execute the following commands on all DataNodes:
 
